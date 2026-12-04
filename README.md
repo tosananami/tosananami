@@ -29,9 +29,5 @@ Webアプリケーションエンジニアです。フロントエンドを専�
 - 🧪 自動テスト
 
 <div align="center">
-  <a href="https://github.com/tosananami">
-    <img src="https://img.shields.io/badge/GitHub-tosananami-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: tosanami" />
-  </a>
-  <br /><br />
   <sub>Thanks for stopping by ✨</sub>
 </div>
