@@ -3,20 +3,17 @@
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=0,2,2,5,30&amp;height=150&amp;section=header&amp;animation=twinkling" alt="波のヘッダー" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:ff79ad,100:ffd76a&amp;height=150&amp;section=header&amp;animation=twinkling" alt="波のヘッダー" />
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=32&amp;duration=2800&amp;pause=2000&amp;color=A9FEF7&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Hey+there!+I'm+tosananami;Web+Application+Engineer;Frontend+Developer;TypeScript+%7C+React+%7C+Next.js" alt="Hello, I'm tosanami. Web application engineer and frontend developer." />
-
-  <p>
-    <strong>Frontend development</strong> · Web applications · Japan 🇯🇵
-  </p>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=32&amp;duration=2800&amp;pause=2000&amp;color=D63384&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Hey+there!+I'm+tosananami👋;Web+Application+Engineer;Frontend+Developer;TypeScript+%7C+React+%7C+Next.js" alt="Hello, I'm tosanami. 👋👋 Web application engineer and frontend developer." />
 </div>
 
 <br />
 
-## Hello, I'm tosanami <img src="./waving-hand.svg" width="36" height="36" alt="waving hand" />
+## Hello, I'm tosanami 👋
 
-Webアプリケーションエンジニアです。フロントエンドを専門に開発しています。
+Webアプリケーションエンジニアです。フロントエンドを専門に開発しています。  
+I’m a web application engineer specializing in frontend development.
 
 ## Tech Stack
 
