@@ -13,7 +13,6 @@
 ## Hello, I'm tosanami 👋
 
 Webアプリケーションエンジニアです。フロントエンドを専門に開発しています。  
-I’m a web application engineer specializing in frontend development.
 
 ## Tech Stack
 
